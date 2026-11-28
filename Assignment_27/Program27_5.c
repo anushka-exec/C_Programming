@@ -17,7 +17,6 @@
 void Reverse(char *str)
 {
     int iLength = 0, iCnt = 0;
-    // char *pTemp = NULL;
 
     if(str == NULL)
     {
@@ -26,14 +25,9 @@ void Reverse(char *str)
 
     iLength = strlen(str);
 
-    // pTemp = str + iLength - 1;
-
     for(iCnt = iLength - 1; iCnt >= 0; iCnt--)
     {
         printf("%c", str[iCnt]);
-
-        // printf("%c", *pTemp);
-        // pTemp--;
     }
 }
 
