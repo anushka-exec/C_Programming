@@ -8,12 +8,18 @@ Programs Included
 
 Displays the ASCII table containing Symbol, Decimal, Hexadecimal and Octal representations of characters from 0 to 255.
 
-    Output:
+    Sample Output:
 
     Decimal    Hex    Octal    Symbol
+    .
+    .
+    .
     65         41     101      A
     66         42     102      B
     67         43     103      C
+    .
+    .
+    .
 
 2) Program26_2.c – Toggle Character Case
 
